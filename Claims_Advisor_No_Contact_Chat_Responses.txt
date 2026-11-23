@@ -1,0 +1,1272 @@
+CLAIMS RESPONSE OPERATIONS — DIGITAL CHAT
+CUSTOMER FOLLOW-UP: NO CONTACT FROM CLAIMS ADVISOR
+Ready-to-paste TXT response library | Auto • Residential • Accident Benefits
+======================================================================================
+
+PURPOSE
+Empathetic, clear responses when a customer opened a claim or has an existing claim
+and has not heard from their Claims Advisor despite an expected callback, email,
+or repeated follow-up attempts. Every CUSTOMER MESSAGE is written for chat.
+
+ESCALATION SEQUENCE — PRESERVE THIS ORDER
+STAGE 1 — Offer/create an activity requesting Claims Advisor contact.
+          Only after the activity is successfully submitted, confirm it was created.
+          The customer-facing stated response timeframe is "within the next
+          24 business hours" (provided by the team; use only if operationally valid).
+STAGE 2 — If the activity response window has passed without contact, the customer
+          can contact us again. Provide the Claims Advisor's team manager
+          contact information ONLY when it is verified and sharing is permitted.
+STAGE 3 — An escalation form can be submitted ONLY AFTER the manager contact
+          information step was completed and documented, and the form is permitted.
+RESTRICTED CASES — Sometimes manager contact details cannot be offered. In those
+          cases do not promise manager information or bypass the sequence by filing
+          the third-step escalation form. Review the approved alternative process.
+
+IMPORTANT WORDING DISTINCTION
+"Within one business day" (original new-claim expectation) and "within the next
+24 business hours" (activity request) are NOT interchangeable. Business hours
+are not necessarily calendar hours; do not convert them to "tomorrow" or give
+an exact date/time without confirmed operating rules. Verify holiday/business-
+day details before saying a deadline was missed.
+
+SAFE USAGE
+- Send one short customer message at a time; do not paste an entire full flow.
+- Select either ELIGIBLE or RESTRICTED manager path; never combine both.
+- Check claim notes before telling a customer which step has been completed.
+- Do not claim an activity/form was submitted until the system confirms success.
+- Do not invent a reason for advisor silence, a callback appointment, or outcome.
+- Confirm the best contact method/number through approved authenticated workflow.
+- Adapt approved service language, policy permissions and privacy requirements.
+- For immediate danger/emergency, guide to emergency help; do not use routine
+  follow-up activities as substitutes for urgent assistance.
+
+VARIABLES — REPLACE AS APPROPRIATE
+{{claim_number}} | {{callback_number}} | {{advisor_name}} | {{concern}}
+{{manager_name}} | {{manager_phone}} | {{manager_email}}
+{{preferred_callback_window}} | {{preferred_contact_method}}
+{{unavailable_hours}} | {{rental_return_date}} | {{deadline}}
+{{contact_attempts_summary}} | {{treatment_or_appointment}}
+{{available_action}} | {{confirmed_action_status}}
+
+NOTE ON EXAMPLE DIALOGUES: Each CUSTOMER MESSAGE is a separate pasteable turn.
+The examples show branching logic, not instructions to send all messages at once.
+
+======================================================================================
+
+######################################################################################
+01 | NEW CLAIM: FRIDAY OPENED, TUESDAY NO CONTACT
+######################################################################################
+
+001. FRIDAY TO TUESDAY — OPENING APOLOGY AND ACTIVITY OFFER
+USE WHEN: First Tuesday follow-up; no advisor contact; next-business-day contact had been communicated.
+
+CUSTOMER MESSAGE 1 (send separately):
+I'm very sorry you still haven't heard from your Claims Advisor. You opened the claim on Friday and were told to expect contact within one business day, so I completely understand why you're following up today. I apologize that we haven't met that expectation.
+
+CUSTOMER MESSAGE 2 (send separately):
+I can create an activity requesting that your Claims Advisor contact you. Once I submit it, the response timeframe is within the next 24 business hours. Would you like me to proceed?
+
+--------------------------------------------------------------------------------------
+
+002. FRIDAY TO TUESDAY — SHORTER, ONE-MESSAGE VERSION
+USE WHEN: Customer prefers short messages.
+
+CUSTOMER MESSAGE:
+I'm very sorry you haven't been contacted since opening your claim on Friday, especially after being told you'd hear back within one business day. I can submit an activity requesting that your Claims Advisor reach you within the next 24 business hours. Would you like me to do that?
+
+--------------------------------------------------------------------------------------
+
+003. FRIDAY TO TUESDAY — CUSTOMER IS UPSET ABOUT THE ORIGINAL PROMISE
+USE WHEN: Customer says they relied on the one-business-day expectation.
+
+CUSTOMER MESSAGE:
+You're right to expect us to follow through on the timeframe you were given. I'm very sorry that you had to contact us again for an update. I can create a follow-up activity for your Claims Advisor, with a response timeframe of the next 24 business hours.
+
+--------------------------------------------------------------------------------------
+
+004. FRIDAY TO TUESDAY — CUSTOMER ASKS WHY NO ONE CALLED
+USE WHEN: There is no verified explanation for the delay.
+
+CUSTOMER MESSAGE:
+I understand why you'd want to know what caused the delay. I don't want to give you an explanation that hasn't been confirmed. What I can do now is document that you've received no contact and create an activity requesting a response from your Claims Advisor.
+
+--------------------------------------------------------------------------------------
+
+005. FRIDAY TO TUESDAY — CUSTOMER ASKS WHETHER MONDAY COUNTED
+USE WHEN: Use only if Monday was a business day; otherwise avoid confirming the timeline.
+
+CUSTOMER MESSAGE:
+If Monday was a regular business day, that would have been the next business day after Friday. I'm sorry you didn't receive the contact you were expecting. I can send a follow-up activity to your Claims Advisor now.
+
+--------------------------------------------------------------------------------------
+
+006. FRIDAY CLAIM, TUESDAY FOLLOW-UP — POSSIBLE HOLIDAY
+USE WHEN: A statutory holiday or other non-business day may affect counting; do not assert a missed deadline without checking.
+
+CUSTOMER MESSAGE:
+I'm sorry you've been left waiting for an update. I understand you were told you'd receive contact within one business day. I'll avoid giving you an incorrect timeline while we verify which days counted, and I can still create an activity requesting a response from your Claims Advisor.
+
+--------------------------------------------------------------------------------------
+
+007. FRIDAY CLAIM — NO ADVISOR ASSIGNED OR ASSIGNMENT UNCLEAR
+USE WHEN: Assignment status is not confirmed.
+
+CUSTOMER MESSAGE:
+I'm sorry you haven't received the contact you were expecting. I don't want to assume who has been assigned to your file. I'll review the information available to me and use the appropriate follow-up process to request an update.
+
+--------------------------------------------------------------------------------------
+
+008. FRIDAY CLAIM — CUSTOMER RECEIVED AUTOMATED ACKNOWLEDGEMENT ONLY
+USE WHEN: Automated email/text received, but no advisor has made contact.
+
+CUSTOMER MESSAGE:
+Thank you for confirming that you only received the automated acknowledgement. I understand you're waiting for a person to contact you about the claim, and I'm sorry that hasn't happened. I can create a follow-up activity for your Claims Advisor.
+
+--------------------------------------------------------------------------------------
+
+009. FRIDAY CLAIM — CUSTOMER NEEDS TO KNOW WHAT TO DO NEXT
+USE WHEN: No advisor contact; no confirmed claim-specific instructions.
+
+CUSTOMER MESSAGE:
+I understand it's difficult to know what to do when you're waiting for your advisor. I'm sorry for the lack of communication. I'll document that you need guidance on the next steps and request a response from the assigned Claims Advisor.
+
+--------------------------------------------------------------------------------------
+
+010. FRIDAY TO TUESDAY — CUSTOMER SAYS THEY CANNOT KEEP CHECKING
+USE WHEN: Customer says they are busy, at work, or repeatedly chasing updates.
+
+CUSTOMER MESSAGE:
+I understand you shouldn't have to keep making time to follow up on a contact you were promised. I'm sorry this has added to your stress. I can record your concern in the activity and request that your Claims Advisor contact you within the next 24 business hours.
+
+--------------------------------------------------------------------------------------
+
+011. FRIDAY TO TUESDAY — ACTIVITY HAS BEEN SUBMITTED
+USE WHEN: Only AFTER the activity is actually created.
+
+CUSTOMER MESSAGE:
+Thank you for giving me the opportunity to help. I've now submitted an activity requesting a call from your Claims Advisor. The response timeframe is within the next 24 business hours. I'm sorry again for the delay.
+
+--------------------------------------------------------------------------------------
+
+012. FRIDAY TO TUESDAY — EXPLAIN CONDITIONAL MANAGER STEP
+USE WHEN: Customer asks what happens if the new activity does not lead to contact; manager details are shareable on this claim.
+
+CUSTOMER MESSAGE:
+If you still haven't heard back after the next 24 business hours, please contact us again. At that point, we can provide your Claims Advisor's team manager's contact information so you have another way to follow up. I'm sorry you've had to take these extra steps.
+
+--------------------------------------------------------------------------------------
+
+013. FRIDAY TO TUESDAY — EXPLAIN RESTRICTED MANAGER STEP
+USE WHEN: Customer asks what happens next; manager details cannot be offered for this claim.
+
+CUSTOMER MESSAGE:
+If you don't receive a response within the next 24 business hours, please contact us again so we can review the available follow-up options for your claim. I'm sorry I can't offer a more immediate resolution today.
+
+--------------------------------------------------------------------------------------
+
+
+######################################################################################
+02 | EXISTING CLAIM: ADVISOR NOT RETURNING CALLS OR MESSAGES
+######################################################################################
+
+014. EXISTING CLAIM — NO CALLBACK FOR SEVERAL DAYS
+USE WHEN: Customer left one or more messages over several days.
+
+CUSTOMER MESSAGE:
+I'm very sorry you've been trying to reach your Claims Advisor for several days without a return call. I understand how frustrating it is to have to chase an update on an existing claim. I can submit an activity requesting that your advisor contact you within the next 24 business hours.
+
+--------------------------------------------------------------------------------------
+
+015. EXISTING CLAIM — LEFT VOICEMAIL
+USE WHEN: Customer says they left a voicemail.
+
+CUSTOMER MESSAGE:
+Thank you for letting me know you left a voicemail. I'm sorry you haven't received a callback. I can document your attempt to reach your Claims Advisor and create an activity requesting a response within the next 24 business hours.
+
+--------------------------------------------------------------------------------------
+
+016. EXISTING CLAIM — SEVERAL UNANSWERED VOICEMAILS
+USE WHEN: Customer reports multiple calls and voicemails.
+
+CUSTOMER MESSAGE:
+I can see why this is upsetting after you've made multiple attempts to get in touch. I'm sorry none of those messages has led to the update you need. I can send an activity that notes your repeated contact attempts and requests a response from your Claims Advisor.
+
+--------------------------------------------------------------------------------------
+
+017. EXISTING CLAIM — UNANSWERED EMAIL
+USE WHEN: Customer emailed advisor and has no reply.
+
+CUSTOMER MESSAGE:
+I'm sorry your email hasn't been answered. I understand you reached out because you need information about your claim. I can create a follow-up activity and note that you've already tried contacting your Claims Advisor by email.
+
+--------------------------------------------------------------------------------------
+
+018. EXISTING CLAIM — CALLS AND EMAILS BOTH UNANSWERED
+USE WHEN: More than one contact method unsuccessful.
+
+CUSTOMER MESSAGE:
+I'm sorry you've been left without a response despite reaching out by both phone and email. You shouldn't have to repeat the same request just to receive an update. I can document both contact attempts and submit an activity requesting contact within the next 24 business hours.
+
+--------------------------------------------------------------------------------------
+
+019. EXISTING CLAIM — ADVISOR PROMISED TO CALL YESTERDAY
+USE WHEN: Customer reports advisor-specific callback promise; not independently verified.
+
+CUSTOMER MESSAGE:
+I'm sorry you didn't receive the callback you were expecting yesterday. I understand how disappointing that is when you were counting on an update. I can note the missed callback and create an activity requesting a response from your advisor.
+
+--------------------------------------------------------------------------------------
+
+020. EXISTING CLAIM — ADVISOR PROMISED TO CALL LAST WEEK
+USE WHEN: Longer overdue promised callback.
+
+CUSTOMER MESSAGE:
+I'm very sorry that the callback you were expecting last week still hasn't happened. I understand your frustration, especially given how long you've already waited. I can record the missed commitment and request follow-up through an advisor activity.
+
+--------------------------------------------------------------------------------------
+
+021. EXISTING CLAIM — ADVISOR HAD BEEN RESPONSIVE, THEN WENT SILENT
+USE WHEN: Sudden lapse in communication after previous contact.
+
+CUSTOMER MESSAGE:
+I understand you've had contact with your Claims Advisor before, so this lack of response is especially concerning. I'm sorry you're now having difficulty reaching them. I can submit a follow-up activity requesting an update on the questions you've raised.
+
+--------------------------------------------------------------------------------------
+
+022. EXISTING CLAIM — CUSTOMER HAS HAD NO UPDATE IN WEEKS
+USE WHEN: Extended gap; no verified claim status.
+
+CUSTOMER MESSAGE:
+I'm truly sorry you've gone this long without a meaningful update. I understand how stressful the uncertainty can be. I can document the length of time you've been waiting and request that your Claims Advisor contact you about the status and next steps.
+
+--------------------------------------------------------------------------------------
+
+023. EXISTING CLAIM — CUSTOMER DOES NOT KNOW ADVISOR NAME
+USE WHEN: No reliable advisor name available to customer.
+
+CUSTOMER MESSAGE:
+I'm sorry you haven't been given a clear point of contact. You shouldn't have to know your advisor's name just to ask for an update. I'll use the claim information available to identify the appropriate follow-up route and request contact.
+
+--------------------------------------------------------------------------------------
+
+024. EXISTING CLAIM — ADVISOR AWAY OR UNAVAILABLE, NOT CONFIRMED
+USE WHEN: Do not speculate about leave, workload, or absences.
+
+CUSTOMER MESSAGE:
+I understand you'd like to know why your advisor hasn't responded. I can't confirm the reason, and I don't want to speculate. I can submit a follow-up request that documents your unanswered messages and asks for contact about your claim.
+
+--------------------------------------------------------------------------------------
+
+025. EXISTING CLAIM — CUSTOMER WANTS ONLY A STATUS UPDATE
+USE WHEN: Status cannot be verified by chat agent.
+
+CUSTOMER MESSAGE:
+I understand you're simply looking for a clear status update. I'm sorry you haven't received one. I don't want to give you unverified claim information, so I can create an activity asking your Claims Advisor to contact you with an update.
+
+--------------------------------------------------------------------------------------
+
+026. EXISTING CLAIM — CUSTOMER HAS ALREADY SENT DOCUMENTS
+USE WHEN: Customer wants confirmation of receipt/review, not accessible to chat.
+
+CUSTOMER MESSAGE:
+I'm sorry you're still waiting to hear whether your documents have been reviewed. I understand that can hold up your next steps. I can note the documents you're asking about and request an update from your Claims Advisor; I won't assume they've been reviewed unless it's confirmed.
+
+--------------------------------------------------------------------------------------
+
+027. EXISTING CLAIM — NO RESPONSE ABOUT ESTIMATE
+USE WHEN: Customer is waiting for review or estimate approval.
+
+CUSTOMER MESSAGE:
+I'm sorry you've had no response about your estimate. I understand you need clarity before you can plan the repairs. I can submit an activity specifically requesting an update on the estimate and any outstanding decisions.
+
+--------------------------------------------------------------------------------------
+
+028. EXISTING CLAIM — NO RESPONSE ABOUT CLAIM PAYMENT
+USE WHEN: Customer expects payment or settlement update.
+
+CUSTOMER MESSAGE:
+I'm sorry you haven't received an update about your payment. I understand how important it is to know where things stand. I can request that your Claims Advisor contact you about the payment status, without promising a payment date that hasn't been confirmed.
+
+--------------------------------------------------------------------------------------
+
+029. EXISTING CLAIM — CUSTOMER HAS RECEIVED CONFLICTING MESSAGES
+USE WHEN: Different people gave different information.
+
+CUSTOMER MESSAGE:
+I'm sorry you've been given different information and haven't been able to clarify it with your advisor. I can understand how confusing that is. I'll include the conflicting information in the follow-up activity and request a clear response from your Claims Advisor.
+
+--------------------------------------------------------------------------------------
+
+
+######################################################################################
+03 | FIRST-STEP ACTIVITY: OFFER, CONSENT, CONFIRMATION
+######################################################################################
+
+030. ACTIVITY OFFER — GENERAL
+USE WHEN: Customer has had no response; first-step activity is appropriate.
+
+CUSTOMER MESSAGE:
+I can create an activity on your claim requesting that your Claims Advisor contact you within the next 24 business hours. May I go ahead and submit that for you?
+
+--------------------------------------------------------------------------------------
+
+031. ACTIVITY OFFER — MORE EMPATHETIC
+USE WHEN: Customer is worried or disappointed.
+
+CUSTOMER MESSAGE:
+I'm sorry you've had to follow up again. I want to make sure your request is documented clearly, so I can submit an activity asking your Claims Advisor to contact you within the next 24 business hours. Would you like me to proceed?
+
+--------------------------------------------------------------------------------------
+
+032. ACTIVITY OFFER — CUSTOMER WANTS EMAIL RATHER THAN CALL
+USE WHEN: Record a preference; do not promise the advisor will use that channel.
+
+CUSTOMER MESSAGE:
+I understand email would be easier for you. I can include your preferred contact method in the activity and ask your Claims Advisor to reach out. The response timeframe for the activity is within the next 24 business hours, although I can't guarantee the method they will use.
+
+--------------------------------------------------------------------------------------
+
+033. ACTIVITY OFFER — SPECIFIC CALLBACK WINDOW REQUESTED
+USE WHEN: Customer asks for a precise time; cannot guarantee a timeslot.
+
+CUSTOMER MESSAGE:
+I understand you'd prefer a call {{preferred_callback_window}}. I can add that preference to the request for your Claims Advisor. I can't guarantee a specific callback time, but the activity response timeframe is within the next 24 business hours.
+
+--------------------------------------------------------------------------------------
+
+034. ACTIVITY OFFER — BEST NUMBER VERIFICATION
+USE WHEN: Need customer's preferred number before sending activity.
+
+CUSTOMER MESSAGE:
+I'd like to make the follow-up request as useful as possible. Is {{callback_number}} still the best number for your Claims Advisor to reach you, or would you prefer a different number?
+
+--------------------------------------------------------------------------------------
+
+035. ACTIVITY OFFER — CUSTOMER HAS A SPECIFIC QUESTION
+USE WHEN: Document the outstanding question.
+
+CUSTOMER MESSAGE:
+I can include your specific concern in the activity so the advisor knows what you need addressed. What is the main question you'd like them to answer when they contact you?
+
+--------------------------------------------------------------------------------------
+
+036. ACTIVITY CREATED — CALLBACK REQUESTED
+USE WHEN: Only after successful submission.
+
+CUSTOMER MESSAGE:
+I've submitted the activity requesting that your Claims Advisor contact you at {{callback_number}}. The response timeframe is within the next 24 business hours. Thank you for confirming your contact information, and I'm sorry again for the delay.
+
+--------------------------------------------------------------------------------------
+
+037. ACTIVITY CREATED — QUESTION RECORDED
+USE WHEN: Only after successful submission.
+
+CUSTOMER MESSAGE:
+The activity has now been submitted. I've included your question about {{concern}} and requested a response from your Claims Advisor within the next 24 business hours. I appreciate your patience with this situation.
+
+--------------------------------------------------------------------------------------
+
+038. ACTIVITY NOT YET CREATED — DO NOT IMPLY SUCCESS
+USE WHEN: Submission pending or system issue.
+
+CUSTOMER MESSAGE:
+I understand how important this callback is. I haven't been able to confirm that the activity was submitted yet, so I don't want to tell you it has been sent. I'll explain the available next step based on what I can verify.
+
+--------------------------------------------------------------------------------------
+
+039. ACTIVITY FAILED — SERVICE ISSUE
+USE WHEN: Activity submission could not be completed; no unsupported promise.
+
+CUSTOMER MESSAGE:
+I'm sorry, but I'm unable to complete the activity submission right now. I don't want to give you a false confirmation. Let me review the alternative follow-up option available for your claim.
+
+--------------------------------------------------------------------------------------
+
+040. ACTIVITY DECLINED BY CUSTOMER
+USE WHEN: Customer does not want an activity.
+
+CUSTOMER MESSAGE:
+I understand you'd rather not have another activity created. I'm sorry the communication so far has been disappointing. If you change your mind, you're welcome to contact us and we can review the follow-up options available for your claim.
+
+--------------------------------------------------------------------------------------
+
+041. ACTIVITY HAS BEEN SUBMITTED — EXPLAIN WHAT IT DOES
+USE WHEN: Customer asks what an activity means.
+
+CUSTOMER MESSAGE:
+An activity is a documented follow-up request on the claim asking your Claims Advisor to contact you about the issue you've raised. It doesn't mean a claim decision has been made, but it puts your request in the advisor's follow-up workflow. The response timeframe is within the next 24 business hours.
+
+--------------------------------------------------------------------------------------
+
+
+######################################################################################
+04 | ACTIVITY OVERDUE: SECOND STEP, MANAGER INFORMATION WHERE PERMITTED
+######################################################################################
+
+042. 24 BUSINESS HOURS PASSED — NO CALLBACK
+USE WHEN: Activity is verified submitted; response window has passed; manager details may be shared.
+
+CUSTOMER MESSAGE:
+I'm very sorry that you still haven't heard back even after the follow-up activity. I understand how frustrating it is to have to contact us yet again. Since that response window has passed, I can provide your Claims Advisor's team manager's contact information so you can raise the concern directly.
+
+--------------------------------------------------------------------------------------
+
+043. ACTIVITY OVERDUE — CONCISE
+USE WHEN: Eligible for manager details; customer wants direct answer.
+
+CUSTOMER MESSAGE:
+I'm sorry the follow-up activity did not result in contact within the expected timeframe. Since you've already completed that step, I can share your Claims Advisor's team manager's contact information, where permitted for this claim.
+
+--------------------------------------------------------------------------------------
+
+044. MANAGER DETAILS — READY TO PROVIDE
+USE WHEN: Verified identity and correct manager contact details; disclosure is permitted.
+
+CUSTOMER MESSAGE:
+I understand you'd like to escalate this. The team manager's contact details are: {{manager_name}}, {{manager_phone}}, {{manager_email}}. I'm sorry it has taken additional follow-up to reach this point.
+
+--------------------------------------------------------------------------------------
+
+045. MANAGER DETAILS — PHONE ONLY
+USE WHEN: Only a verified phone number is available and shareable.
+
+CUSTOMER MESSAGE:
+I'm sorry you haven't received the promised callback. The team manager can be reached at {{manager_phone}}. That's the verified contact detail I'm able to provide for this claim.
+
+--------------------------------------------------------------------------------------
+
+046. MANAGER DETAILS — EMAIL ONLY
+USE WHEN: Only a verified email is available and shareable.
+
+CUSTOMER MESSAGE:
+I understand you'd like to contact the team manager directly. The verified email address I can provide is {{manager_email}}. I'm sorry the earlier follow-up did not resolve this.
+
+--------------------------------------------------------------------------------------
+
+047. MANAGER DETAILS — NOT YET AVAILABLE TO SHARE
+USE WHEN: Manager contact is allowed but accurate details must first be verified.
+
+CUSTOMER MESSAGE:
+I'm sorry you're still waiting for a response. I don't want to give you incorrect contact information. I'm checking what verified team manager contact details are available for your claim before sharing anything.
+
+--------------------------------------------------------------------------------------
+
+048. CUSTOMER ASKS WHY THEY MUST CALL AGAIN
+USE WHEN: Second-step manager details are applicable.
+
+CUSTOMER MESSAGE:
+You're right that you shouldn't have to keep contacting us for a response. I'm sorry our earlier follow-up didn't lead to the contact you expected. Since the activity response window has passed, I can now give you the team manager's contact information where permitted, so you have a direct next step.
+
+--------------------------------------------------------------------------------------
+
+049. CUSTOMER WANTS MANAGER TO CALL THEM INSTEAD
+USE WHEN: Cannot promise a manager callback or submit manager activity unless process allows it.
+
+CUSTOMER MESSAGE:
+I understand you'd prefer the manager to contact you rather than having to reach out yourself. I can't promise a callback from the manager through this chat, but I can share their verified contact details if sharing them is permitted on your claim.
+
+--------------------------------------------------------------------------------------
+
+050. CUSTOMER WANTS DIRECT TRANSFER TO MANAGER
+USE WHEN: No direct transfer supported in agent workflow.
+
+CUSTOMER MESSAGE:
+I understand you'd like to speak with the team manager now. I'm sorry, but I'm not able to transfer this chat directly to them. If the claim is eligible, I can provide their verified contact information for you to use.
+
+--------------------------------------------------------------------------------------
+
+051. CUSTOMER ASKS FOR MANAGER BEFORE AN ACTIVITY IS CREATED
+USE WHEN: Activity stage has not happened yet; manager step not yet available under described sequence.
+
+CUSTOMER MESSAGE:
+I understand you'd prefer to go straight to the manager, especially after waiting for a response. I'm sorry for the delay. The next available step at this stage is for me to create an activity requesting contact from your Claims Advisor within the next 24 business hours.
+
+--------------------------------------------------------------------------------------
+
+052. CUSTOMER ASKS FOR MANAGER BEFORE THE ACTIVITY WINDOW EXPIRES
+USE WHEN: Activity submitted, but 24 business hours have not passed.
+
+CUSTOMER MESSAGE:
+I understand you want to escalate this sooner. I'm sorry the wait is frustrating. The activity is still within its stated response window, so the next step is to allow that follow-up period to finish; if you still receive no response afterward, please contact us and we can review manager contact options for your claim.
+
+--------------------------------------------------------------------------------------
+
+053. REPEAT ACTIVITY VERSUS MANAGER DETAILS
+USE WHEN: Activity already missed; eligible manager details can be provided.
+
+CUSTOMER MESSAGE:
+I understand you don't want another activity when the first one didn't bring a response. I'm sorry you've been put in that position. Since the first activity's response window has passed, I can offer the next step by providing the team manager's contact information, if permitted for your claim.
+
+--------------------------------------------------------------------------------------
+
+054. AFTER MANAGER CONTACT INFO IS SHARED — SIMPLE CLOSING
+USE WHEN: Manager info shared; no escalation form requested or appropriate yet.
+
+CUSTOMER MESSAGE:
+I've provided the team manager's contact information for your follow-up. I'm sorry this was necessary, and I hope it helps you obtain the update you've been waiting for. If the concern remains unresolved after you follow up, please let us know so we can review the next available step.
+
+--------------------------------------------------------------------------------------
+
+
+######################################################################################
+05 | THIRD STEP: ESCALATION FORM ONLY AFTER MANAGER INFO PROVIDED
+######################################################################################
+
+055. CUSTOMER HAS MANAGER DETAILS AND CONCERN REMAINS UNRESOLVED
+USE WHEN: Prior manager information sharing is verified and escalation form permitted.
+
+CUSTOMER MESSAGE:
+I'm sorry the issue is still unresolved even after you were provided the team manager's contact information. I understand how disappointing that is. Since that step has already been completed, I can submit an escalation form to document your concern for further review.
+
+--------------------------------------------------------------------------------------
+
+056. ESCALATION FORM — CUSTOMER AGREES
+USE WHEN: Manager info was already provided; collect concise concern, then submit.
+
+CUSTOMER MESSAGE:
+Thank you for confirming. I'll include that you've experienced {{contact_attempts_summary}} and are still waiting for an update about {{concern}}. I'll submit the escalation form using the information available on your claim.
+
+--------------------------------------------------------------------------------------
+
+057. ESCALATION FORM — SUCCESSFULLY SUBMITTED
+USE WHEN: Only after verified form submission.
+
+CUSTOMER MESSAGE:
+I've submitted the escalation form regarding the lack of response and the concern you've described. I'm very sorry you've had to go through multiple follow-up steps. I can't guarantee a specific response time for this review unless one has been confirmed.
+
+--------------------------------------------------------------------------------------
+
+058. CUSTOMER ASKS WHAT ESCALATION FORM DOES
+USE WHEN: Manager information previously provided; form is available.
+
+CUSTOMER MESSAGE:
+The escalation form records the unresolved concern for further review after the team manager contact step. It doesn't guarantee a particular claim decision or a specific callback time, but it formally documents the issue you're asking to have addressed.
+
+--------------------------------------------------------------------------------------
+
+059. CUSTOMER REQUESTS ESCALATION FORM BEFORE MANAGER INFO PROVIDED
+USE WHEN: Do not submit escalation form out of sequence.
+
+CUSTOMER MESSAGE:
+I understand you want this escalated, and I'm sorry you haven't received the response you need. Under the process available to me, the escalation form is the step after the team manager's contact information has been provided. I'll help you with the next eligible step rather than promise a submission I can't make yet.
+
+--------------------------------------------------------------------------------------
+
+060. CUSTOMER HAS MANAGER DETAILS BUT HAS NOT REACHED OUT YET
+USE WHEN: Customer asks to skip to escalation form; actual form eligibility may require unresolved concern after manager step.
+
+CUSTOMER MESSAGE:
+I understand you want to avoid more delays. The team manager contact step has been made available, and I'd encourage you to use those details first. If the issue remains unresolved, please contact us again so we can review submitting the escalation form.
+
+--------------------------------------------------------------------------------------
+
+061. CUSTOMER CONTACTED MANAGER; STILL NO RESPONSE
+USE WHEN: Manager details had been provided; unresolved complaint and form available.
+
+CUSTOMER MESSAGE:
+I'm very sorry that you also tried the team manager and still haven't received a response. I understand how discouraging this has become. Since the manager contact information was already provided, I can submit the escalation form to document the ongoing communication issue.
+
+--------------------------------------------------------------------------------------
+
+062. CUSTOMER SAYS MANAGER REFUSED TO HELP
+USE WHEN: Do not assess manager conduct; information step verified.
+
+CUSTOMER MESSAGE:
+I'm sorry your conversation with the manager didn't resolve the concern. I understand that you still need answers. Since the manager contact step has been completed, I can document what happened and submit an escalation form for further review, if you'd like.
+
+--------------------------------------------------------------------------------------
+
+063. CUSTOMER WANTS AN ESCALATION FORM REFERENCE
+USE WHEN: Reference available only if system generated one.
+
+CUSTOMER MESSAGE:
+I can share an escalation reference if the system provides one. I don't want to invent a reference number, so I'll provide only what is confirmed after submission.
+
+--------------------------------------------------------------------------------------
+
+064. ESCALATION FORM CANNOT BE SUBMITTED DUE TO TECHNICAL ISSUE
+USE WHEN: Prerequisites met; form submission failed.
+
+CUSTOMER MESSAGE:
+I'm sorry, but I haven't been able to confirm that the escalation form was submitted. I don't want to tell you it's been filed when it hasn't. I'll review the approved alternative process available to us for this situation.
+
+--------------------------------------------------------------------------------------
+
+065. CUSTOMER EXPECTS IMMEDIATE RESOLUTION FROM ESCALATION FORM
+USE WHEN: Set accurate expectations.
+
+CUSTOMER MESSAGE:
+I understand why you're hoping for an immediate resolution after so much follow-up. I'm sorry it's reached this point. The escalation form records your concern for review; it doesn't guarantee an immediate decision or a particular outcome.
+
+--------------------------------------------------------------------------------------
+
+
+######################################################################################
+06 | MANAGER CONTACT INFORMATION CANNOT BE OFFERED
+######################################################################################
+
+066. RESTRICTED CLAIM — INITIAL FOLLOW-UP
+USE WHEN: Manager details cannot be disclosed; activity step still available.
+
+CUSTOMER MESSAGE:
+I'm very sorry you've been unable to reach your Claims Advisor. I can create an activity requesting contact within the next 24 business hours, and I can note how many times you've already tried to reach them.
+
+--------------------------------------------------------------------------------------
+
+067. RESTRICTED CLAIM — NO CALLBACK AFTER ACTIVITY
+USE WHEN: Response period expired; manager contact information cannot be offered.
+
+CUSTOMER MESSAGE:
+I'm sorry you're still waiting despite the follow-up request. I understand why you'd want to take this further. I'm unable to provide team manager contact information for this claim, but I can review the other follow-up options available to us and document that the expected response did not happen.
+
+--------------------------------------------------------------------------------------
+
+068. RESTRICTED CLAIM — CUSTOMER EXPLICITLY REQUESTS MANAGER PHONE
+USE WHEN: Cannot share manager contact details.
+
+CUSTOMER MESSAGE:
+I understand why you're asking for the manager's number. I'm sorry for the ongoing communication delay, but I'm unable to share the team manager's contact information for this claim. I can help with the follow-up options that are available to me.
+
+--------------------------------------------------------------------------------------
+
+069. RESTRICTED CLAIM — CUSTOMER ASKS WHY MANAGER INFO CANNOT BE GIVEN
+USE WHEN: Do not disclose unsupported internal eligibility rationale.
+
+CUSTOMER MESSAGE:
+I understand that this is frustrating, especially when you're trying to resolve a lack of contact. I'm not able to provide the team manager's details in this case, and I don't want to give you a reason that I can't verify. I can still record your concern and review the permitted next steps.
+
+--------------------------------------------------------------------------------------
+
+070. RESTRICTED CLAIM — CUSTOMER ASKS FOR ESCALATION FORM
+USE WHEN: Manager info has not been provided; do not submit form.
+
+CUSTOMER MESSAGE:
+I understand you'd like to submit an escalation form. I'm sorry you're still waiting for answers. That form follows the manager contact information step, which hasn't been completed for this claim, so I can't submit it through that route. I can review the alternative follow-up options available.
+
+--------------------------------------------------------------------------------------
+
+071. RESTRICTED CLAIM — CUSTOMER SAYS PROCESS IS UNFAIR
+USE WHEN: Acknowledge without changing access rules.
+
+CUSTOMER MESSAGE:
+I understand why that feels unfair when you've already been waiting so long. I'm sorry the options are limited in this situation. I won't promise a manager contact or escalation form that I can't provide, but I will explain the follow-up options that are actually available for your claim.
+
+--------------------------------------------------------------------------------------
+
+072. RESTRICTED CLAIM — CUSTOMER WANTS SOMEONE ELSE RESPONSIBLE
+USE WHEN: No approved alternate recipient confirmed.
+
+CUSTOMER MESSAGE:
+I understand you're looking for someone who can take ownership of the lack of communication. I'm sorry you haven't been able to get an answer. I can document that concern and use the approved follow-up process, without promising a direct manager contact that isn't available for this claim.
+
+--------------------------------------------------------------------------------------
+
+073. RESTRICTED CLAIM — CLOSING AFTER ACTIVITY
+USE WHEN: Activity submitted; do not promise manager details as next step.
+
+CUSTOMER MESSAGE:
+I've submitted the follow-up activity, and the response timeframe is within the next 24 business hours. I'm very sorry for the delay. If you still don't receive contact, please reach back out so we can review the next permitted follow-up option for your claim.
+
+--------------------------------------------------------------------------------------
+
+
+######################################################################################
+07 | URGENT CONCERNS WHILE THE ADVISOR IS UNRESPONSIVE
+######################################################################################
+
+074. VEHICLE NOT DRIVABLE
+USE WHEN: Customer needs help due to undrivable vehicle; no assumed tow coverage.
+
+CUSTOMER MESSAGE:
+I'm sorry you haven't been able to get a response, especially while your vehicle isn't drivable. I understand this may be affecting your day-to-day needs. I'll clearly include the vehicle's condition and your request for next steps in the advisor follow-up activity.
+
+--------------------------------------------------------------------------------------
+
+075. CUSTOMER IS STRANDED OR CURRENTLY UNSAFE
+USE WHEN: Immediate safety issue; do not treat 24-business-hour activity as emergency assistance.
+
+CUSTOMER MESSAGE:
+I'm very sorry you're dealing with this. Your immediate safety comes first. If you're in danger or need emergency assistance, please contact local emergency services. A routine Claims Advisor activity isn't an emergency response, so I don't want you to rely on that for immediate help.
+
+--------------------------------------------------------------------------------------
+
+076. RENTAL VEHICLE ENDING SOON
+USE WHEN: Rental end date approaching; extension not confirmed.
+
+CUSTOMER MESSAGE:
+I'm sorry you haven't heard back when your rental return date is approaching. I understand you need an answer to avoid unexpected costs. I can mark the rental end date of {{rental_return_date}} and your request for guidance in the activity, but I can't authorize an extension through this chat.
+
+--------------------------------------------------------------------------------------
+
+077. RENTAL COVERAGE OR REIMBURSEMENT QUESTION
+USE WHEN: Coverage decision not verified.
+
+CUSTOMER MESSAGE:
+I understand you're waiting for an answer about rental coverage or reimbursement, and I'm sorry the lack of communication has made planning difficult. I'll ask your Claims Advisor to clarify the applicable coverage and next steps. I don't want to confirm an expense will be covered without that review.
+
+--------------------------------------------------------------------------------------
+
+078. REPAIR SHOP WAITING FOR APPROVAL
+USE WHEN: Repair shop cannot proceed; no assumed authorization.
+
+CUSTOMER MESSAGE:
+I'm sorry the repair shop is waiting for a response and that the delay is affecting your vehicle repairs. I can include the shop's concern and the pending approval in the follow-up request. I can't approve the repairs through this chat, but I can make sure the request is documented.
+
+--------------------------------------------------------------------------------------
+
+079. VEHICLE IN STORAGE ACCUMULATING CHARGES
+USE WHEN: Possible storage fees; avoid coverage advice.
+
+CUSTOMER MESSAGE:
+I'm sorry the lack of response may be leading to storage charges. I understand why this needs attention. I can record where the vehicle is being held, the charges you're concerned about, and your request for the advisor's guidance. I can't confirm responsibility for those charges without a claim review.
+
+--------------------------------------------------------------------------------------
+
+080. TOW TRUCK INVOICE OR TOWING APPROVAL
+USE WHEN: Customer waiting for towing reimbursement or direction.
+
+CUSTOMER MESSAGE:
+I'm sorry you haven't received an answer about the towing arrangements or invoice. I understand you need clarity before incurring more expense. I can submit a follow-up request describing the towing issue and asking your Claims Advisor to advise on the next steps.
+
+--------------------------------------------------------------------------------------
+
+081. HOME CLAIM — ACTIVE WATER LEAK OR ONGOING DAMAGE
+USE WHEN: Customer reports active property loss; do not advise unsafe work.
+
+CUSTOMER MESSAGE:
+I'm sorry you haven't heard back while the damage is ongoing. I understand this is urgent. Please prioritize your safety and take reasonable steps to prevent further damage only when safe to do so, and retain receipts and photos where possible. I'll also request advisor follow-up about the claim-specific next steps.
+
+--------------------------------------------------------------------------------------
+
+082. HOME CLAIM — SEWAGE BACKUP AND UNSAFE CONDITIONS
+USE WHEN: Sewage exposure; never suggest handling contamination unprotected.
+
+CUSTOMER MESSAGE:
+I'm very sorry you're dealing with sewage damage without a timely update. I understand the urgency. Please avoid entering or handling contaminated areas if it's unsafe, and use qualified emergency assistance where needed. I can document the situation and request a response from the Claims Advisor.
+
+--------------------------------------------------------------------------------------
+
+083. HOME CLAIM — TEMPORARY ACCOMMODATION
+USE WHEN: Customer cannot stay home; eligibility unverified.
+
+CUSTOMER MESSAGE:
+I'm sorry you're waiting for guidance when you may not be able to stay in your home. I understand how unsettling this is. I can include your accommodation concern in a follow-up activity, but I don't want to promise coverage or reimbursement before the claim is reviewed.
+
+--------------------------------------------------------------------------------------
+
+084. ACCIDENT BENEFITS — TREATMENT OR APPOINTMENT TIMING
+USE WHEN: Customer needs an AB response; no medical advice or authorization promise.
+
+CUSTOMER MESSAGE:
+I'm sorry you haven't received a response about your Accident Benefits claim, especially when you're trying to arrange treatment. I understand the time sensitivity. I'll document the question about {{treatment_or_appointment}} and request contact from the appropriate Claims Advisor; I can't approve treatment through this chat.
+
+--------------------------------------------------------------------------------------
+
+085. ACCIDENT BENEFITS — CUSTOMER REPORTS WORSENING INJURIES
+USE WHEN: Potential need for healthcare, separate from callback.
+
+CUSTOMER MESSAGE:
+I'm sorry you're dealing with worsening injuries and haven't received an update. Please seek medical care promptly if your symptoms are worsening or you're concerned about your health. I can also document the claims question and request an advisor response, but a callback request is not a substitute for medical care.
+
+--------------------------------------------------------------------------------------
+
+086. CUSTOMER FACING UNEXPECTED OUT-OF-POCKET COSTS
+USE WHEN: Additional expenses may occur during delay; coverage unconfirmed.
+
+CUSTOMER MESSAGE:
+I'm sorry you're worried about additional costs while waiting for your advisor. I understand why you need an answer before making another decision. I can document the expense, its deadline, and your request for guidance, but I can't guarantee it will be reimbursed.
+
+--------------------------------------------------------------------------------------
+
+087. CRITICAL DEADLINE IDENTIFIED
+USE WHEN: Customer supplies a deadline; no special urgent routing promised unless available.
+
+CUSTOMER MESSAGE:
+Thank you for explaining the deadline of {{deadline}}. I'm sorry you haven't received a response with that date approaching. I can make the deadline clear in the follow-up activity and check what follow-up options are available, without promising an immediate callback.
+
+--------------------------------------------------------------------------------------
+
+
+######################################################################################
+08 | FRUSTRATED CUSTOMERS, COMPLAINTS, AND TRUST
+######################################################################################
+
+088. CUSTOMER SAYS THIS IS UNACCEPTABLE
+USE WHEN: General high frustration.
+
+CUSTOMER MESSAGE:
+I understand why you feel that way. You were expecting communication about your claim, and that hasn't happened. I'm very sorry you've been put in the position of chasing an update. I can document this and take the next follow-up step available on your claim.
+
+--------------------------------------------------------------------------------------
+
+089. CUSTOMER SAYS TD DOES NOT CARE
+USE WHEN: Customer feels ignored.
+
+CUSTOMER MESSAGE:
+I'm sorry our lack of communication has made you feel ignored. Your concern deserves a response, and I understand why your confidence has been affected. I can document what you've experienced and request that your Claims Advisor contact you.
+
+--------------------------------------------------------------------------------------
+
+090. CUSTOMER SAYS THEY PAY PREMIUMS AND EXPECT SERVICE
+USE WHEN: Customer cites cost and expectations.
+
+CUSTOMER MESSAGE:
+I understand why you're disappointed. You expect timely communication when you need help with a claim, and I'm sorry that hasn't been your experience. I can submit a follow-up request and make clear that you've been waiting for a response.
+
+--------------------------------------------------------------------------------------
+
+091. CUSTOMER SAYS THIS IS THEIR THIRD CHAT
+USE WHEN: Repeated chats; previous activities may exist but not yet verified.
+
+CUSTOMER MESSAGE:
+I'm very sorry you've had to contact us through chat multiple times about the same issue. I understand how exhausting that is. I'll review the follow-up steps already documented so I don't simply ask you to repeat a step you've completed.
+
+--------------------------------------------------------------------------------------
+
+092. CUSTOMER IS ANGRY ABOUT BEING TOLD 24 BUSINESS HOURS AGAIN
+USE WHEN: Customer worries it is just another delay.
+
+CUSTOMER MESSAGE:
+I understand why another timeframe is not reassuring after the first one was missed. I'm sorry. The activity is a documented request for contact, not a guarantee of an immediate claim decision. If that response window passes without contact, the next step may be to provide the team manager's details where permitted.
+
+--------------------------------------------------------------------------------------
+
+093. CUSTOMER SAYS STOP APOLOGIZING AND FIX IT
+USE WHEN: Acknowledge once, move straight to action.
+
+CUSTOMER MESSAGE:
+Understood. The next action I can take is {{available_action}}. I can do that now and explain what the follow-up process allows after that.
+
+--------------------------------------------------------------------------------------
+
+094. CUSTOMER USES PROFANITY
+USE WHEN: No personal threats; keep response calm.
+
+CUSTOMER MESSAGE:
+I can see that this has been extremely frustrating. You have been waiting for information and haven't received it. I want to help you move to the next available follow-up step for your claim.
+
+--------------------------------------------------------------------------------------
+
+095. CUSTOMER SAYS THEY ARE FILING A COMPLAINT
+USE WHEN: Do not discourage complaints or invent complaint channels.
+
+CUSTOMER MESSAGE:
+I understand why you're considering making a complaint, and I'm sorry your experience has reached that point. I can document your concerns and explain the follow-up and escalation options available at the stage your claim is currently at.
+
+--------------------------------------------------------------------------------------
+
+096. CUSTOMER THREATENS TO CONTACT REGULATOR OR OMBUDSMAN
+USE WHEN: Do not discourage external rights; keep to channel role.
+
+CUSTOMER MESSAGE:
+I understand you want this addressed and may choose to raise the concern through other channels. That's your decision. I'm sorry you've had to consider it, and I can still explain the immediate follow-up step available on your claim.
+
+--------------------------------------------------------------------------------------
+
+097. CUSTOMER THREATENS LEGAL ACTION
+USE WHEN: Do not give legal advice or argue.
+
+CUSTOMER MESSAGE:
+I understand how serious this situation is to you, and I'm sorry you're still waiting for answers. I can't provide legal advice, but I can document your communication concerns and help with the claim follow-up process available through chat.
+
+--------------------------------------------------------------------------------------
+
+098. CUSTOMER SAYS THEY WILL CANCEL POLICY
+USE WHEN: Claims chat not policy cancellation department.
+
+CUSTOMER MESSAGE:
+I'm sorry the claim experience has left you feeling this way. I understand timely communication matters. I can help with the claim follow-up here, and if you want to discuss changes to your policy, the Client Advice Centre is the appropriate team for policy-related assistance.
+
+--------------------------------------------------------------------------------------
+
+099. CUSTOMER IS ANXIOUS AND OVERWHELMED
+USE WHEN: Prioritize concise reassurance and action.
+
+CUSTOMER MESSAGE:
+I'm sorry this delay has added more worry to an already difficult situation. I understand you just need someone to tell you what's happening. I can document that request and ask your Claims Advisor to contact you with the next steps.
+
+--------------------------------------------------------------------------------------
+
+100. CUSTOMER SAYS ADVISOR IS DELIBERATELY IGNORING THEM
+USE WHEN: Do not speculate about intent.
+
+CUSTOMER MESSAGE:
+I understand why the lack of response feels personal after so many attempts. I'm sorry you've been left waiting. I can't determine why the messages haven't been returned, but I can document the missed contact and request a response.
+
+--------------------------------------------------------------------------------------
+
+101. CUSTOMER DEMANDS A GUARANTEE
+USE WHEN: Differentiate stated response timeframe from guaranteed outcome.
+
+CUSTOMER MESSAGE:
+I understand you're asking for certainty after previous delays. The activity's stated response timeframe is within the next 24 business hours, but I can't guarantee a specific callback time or claim outcome. I can make sure your request is recorded accurately and explain the next available step if you still don't hear back.
+
+--------------------------------------------------------------------------------------
+
+102. CUSTOMER COMPLIMENTS THE CHAT REP BUT IS UPSET WITH ADVISOR
+USE WHEN: Appreciate without dismissing concern.
+
+CUSTOMER MESSAGE:
+Thank you for saying that. I'm glad I could at least help with the follow-up, and I'm sorry the communication about your claim has been so difficult. I want to make sure your concerns are reflected clearly in the request.
+
+--------------------------------------------------------------------------------------
+
+
+######################################################################################
+09 | SPECIFIC FOLLOW-UP QUESTIONS ABOUT PROCESS
+######################################################################################
+
+103. WHY WAS I TOLD ONE BUSINESS DAY?
+USE WHEN: Do not invent explanation of service standard.
+
+CUSTOMER MESSAGE:
+I understand why you're questioning that timeframe since you weren't contacted as expected. I'm sorry for the disappointment. I can't explain the specific delay without verified information, but I can document that the original one-business-day expectation wasn't met and request a follow-up.
+
+--------------------------------------------------------------------------------------
+
+104. DOES 24 BUSINESS HOURS MEAN TOMORROW?
+USE WHEN: Avoid equating 24 business hours with a calendar day or one business day.
+
+CUSTOMER MESSAGE:
+Not necessarily. The wording is 24 business hours, which is different from 24 calendar hours and may extend across more than one business day depending on the operating schedule and holidays. I don't want to give you an incorrect date, so I'll stick to the verified response window.
+
+--------------------------------------------------------------------------------------
+
+105. CAN YOU CALL THE ADVISOR NOW?
+USE WHEN: No direct dial or reach-out promise without tool/workflow confirmation.
+
+CUSTOMER MESSAGE:
+I understand you'd prefer an immediate connection. I can't promise that I can reach the assigned advisor directly through chat. The follow-up option I can offer is to create an activity requesting contact from them.
+
+--------------------------------------------------------------------------------------
+
+106. CAN YOU SEND THE ADVISOR AN EMAIL INSTEAD?
+USE WHEN: Activity is the supported option; don't promise personal email.
+
+CUSTOMER MESSAGE:
+I understand you'd prefer a direct email. The supported follow-up process available to me is to create an activity on your claim requesting contact. I can include the question you want answered so it reaches the advisor as part of that request.
+
+--------------------------------------------------------------------------------------
+
+107. CAN YOU TELL ME WHAT THE ADVISOR IS DOING?
+USE WHEN: Case status not verified.
+
+CUSTOMER MESSAGE:
+I understand you'd like to know what's happening behind the scenes. I don't want to guess about the work being done on your file. I can request a clear status update from your Claims Advisor and document the specific information you're waiting for.
+
+--------------------------------------------------------------------------------------
+
+108. CAN YOU APPROVE THE CLAIM WHILE WE WAIT?
+USE WHEN: Chat rep does not make claim decisions.
+
+CUSTOMER MESSAGE:
+I understand you're hoping to move the claim forward today. I'm not able to make or change the Claims Advisor's coverage or payment decisions through this chat. I can request that the advisor contact you about the decision you're waiting for.
+
+--------------------------------------------------------------------------------------
+
+109. CAN YOU CHANGE MY CLAIMS ADVISOR?
+USE WHEN: Reassignment authority not confirmed.
+
+CUSTOMER MESSAGE:
+I understand why you're asking for someone different after the lack of response. I can't promise a reassignment through this chat. I can document your request and explain the permitted follow-up or escalation step for your claim.
+
+--------------------------------------------------------------------------------------
+
+110. CAN YOU GIVE ME THE ADVISOR DIRECT PHONE OR EMAIL?
+USE WHEN: Only share verified/disclosable details under process.
+
+CUSTOMER MESSAGE:
+I understand that a direct contact method would be helpful. I can provide only the advisor contact details that are verified and permitted to be shared on your claim. If those aren't available, I can still create a documented follow-up request.
+
+--------------------------------------------------------------------------------------
+
+111. CAN YOU OPEN A SECOND CLAIM TO GET ATTENTION?
+USE WHEN: Avoid duplicate claims as escalation shortcut.
+
+CUSTOMER MESSAGE:
+I understand you're trying to get a response quickly. Opening another claim for the same incident wouldn't be the right follow-up step. I can help request an update on the existing claim instead.
+
+--------------------------------------------------------------------------------------
+
+112. I CANNOT ANSWER CALLS WHILE AT WORK
+USE WHEN: Record contact preference and constraints.
+
+CUSTOMER MESSAGE:
+Thank you for letting me know. I can include that you're unavailable for calls during {{unavailable_hours}} and that your preferred contact method is {{preferred_contact_method}}. I can't guarantee a particular contact method or time, but I'll make your preference clear in the request.
+
+--------------------------------------------------------------------------------------
+
+113. CAN YOU KEEP THIS CHAT OPEN UNTIL THEY CALL?
+USE WHEN: Agent cannot promise open-ended hold.
+
+CUSTOMER MESSAGE:
+I understand you'd prefer to stay connected until you hear from the advisor. I can't keep this chat open as a guarantee of when they will respond. I can submit the follow-up activity and explain how to reconnect with us if the response window passes without contact.
+
+--------------------------------------------------------------------------------------
+
+114. WILL A MANAGER APPROVE MY PAYMENT FASTER?
+USE WHEN: Manager contact doesn't imply claim outcome.
+
+CUSTOMER MESSAGE:
+I understand you're hoping the manager can speed up the decision. Sharing the manager's contact information is a way to raise the communication concern; it doesn't guarantee approval or a faster payment. The claim decision still needs the appropriate review.
+
+--------------------------------------------------------------------------------------
+
+115. WILL THE ESCALATION FORM GUARANTEE A CALLBACK?
+USE WHEN: No guarantee unless verified.
+
+CUSTOMER MESSAGE:
+I understand why you'd want a firm commitment after repeated delays. The escalation form documents the unresolved concern for further review, but I can't guarantee a callback or exact response time unless one has been confirmed.
+
+--------------------------------------------------------------------------------------
+
+116. I HAVE NO CLAIM NUMBER
+USE WHEN: Do not ask for confidential information outside approved authenticated workflow.
+
+CUSTOMER MESSAGE:
+That's okay. If you're already authenticated in this chat, I'll work with the claim information available to me to identify the correct follow-up route. I won't ask you to open a duplicate claim just because you don't have the number handy.
+
+--------------------------------------------------------------------------------------
+
+117. I WANT CONFIRMATION IN WRITING
+USE WHEN: Chat can provide written text; no email guarantee.
+
+CUSTOMER MESSAGE:
+Of course. I can confirm in this chat what step was completed and the stated response window. If I've submitted an activity, I'll say so clearly; I won't describe it as completed until the submission is confirmed.
+
+--------------------------------------------------------------------------------------
+
+
+######################################################################################
+10 | CLOSEOUTS AND SHORT ACKNOWLEDGEMENTS
+######################################################################################
+
+118. SIMPLE THANK-YOU AFTER CUSTOMER CONFIRMS INFORMATION
+USE WHEN: Customer provides phone number or concern.
+
+CUSTOMER MESSAGE:
+Thank you for confirming that. I'll include it in the follow-up request so your Claims Advisor knows how best to reach you.
+
+--------------------------------------------------------------------------------------
+
+119. ACKNOWLEDGING CUSTOMER HAS WAITED A LONG TIME
+USE WHEN: Empathy before next action.
+
+CUSTOMER MESSAGE:
+Thank you for explaining how long you've been waiting. I'm sorry you haven't received a response, and I appreciate you giving me the details so I can document this properly.
+
+--------------------------------------------------------------------------------------
+
+120. ACKNOWLEDGING REPEATED ATTEMPTS
+USE WHEN: Customer gives call/email history.
+
+CUSTOMER MESSAGE:
+Thank you for sharing those details. I understand you've tried more than once, and I'm sorry you still haven't received an answer.
+
+--------------------------------------------------------------------------------------
+
+121. ACTIVITY SUBMITTED — CONCISE CLOSE
+USE WHEN: First stage complete; activity confirmed.
+
+CUSTOMER MESSAGE:
+I've submitted the activity requesting advisor contact within the next 24 business hours. I'm sorry again for the delay, and thank you for reaching out so we could document your concern.
+
+--------------------------------------------------------------------------------------
+
+122. ACTIVITY SUBMITTED — ELIGIBLE MANAGER NEXT STEP
+USE WHEN: Stage one complete, manager info shareable if response window misses.
+
+CUSTOMER MESSAGE:
+The follow-up activity has been submitted. If you don't hear back within the next 24 business hours, please contact us again; where permitted, we can provide your Claims Advisor's team manager's contact information as the next step.
+
+--------------------------------------------------------------------------------------
+
+123. ACTIVITY SUBMITTED — RESTRICTED NEXT STEP
+USE WHEN: Stage one complete; manager contact information unavailable.
+
+CUSTOMER MESSAGE:
+The follow-up activity has been submitted. If you don't hear back within the next 24 business hours, please contact us again and we'll review the follow-up options available for this claim.
+
+--------------------------------------------------------------------------------------
+
+124. MANAGER DETAILS SHARED — CLOSE
+USE WHEN: Second stage complete.
+
+CUSTOMER MESSAGE:
+I've provided the verified team manager contact information available for this claim. I'm sorry this issue wasn't resolved sooner. Please let us know if the concern remains unresolved after you follow up.
+
+--------------------------------------------------------------------------------------
+
+125. ESCALATION FORM SUBMITTED — CLOSE
+USE WHEN: Third stage completed and confirmed.
+
+CUSTOMER MESSAGE:
+I've confirmed the escalation form was submitted. I'm sorry your concern has remained unresolved through the earlier steps. Thank you for giving me the details needed to document it accurately.
+
+--------------------------------------------------------------------------------------
+
+126. CUSTOMER HAS TO LEAVE CHAT
+USE WHEN: Do not claim activity was submitted if it was not.
+
+CUSTOMER MESSAGE:
+I understand you need to go. I'm sorry this has taken additional time today. Before you leave, I want to be clear about what has and hasn't been completed: {{confirmed_action_status}}. You're welcome to contact us again if you need further assistance.
+
+--------------------------------------------------------------------------------------
+
+127. CUSTOMER SAYS THANKS, STILL DISAPPOINTED
+USE WHEN: Emotional acknowledgment in close.
+
+CUSTOMER MESSAGE:
+You're welcome. I understand why you're still disappointed, and I'm sorry the follow-up has been necessary. I hope you receive the clarity you've been waiting for.
+
+--------------------------------------------------------------------------------------
+
+128. CUSTOMER IS LEAVING WITHOUT RESOLUTION
+USE WHEN: Honest closing when no resolution.
+
+CUSTOMER MESSAGE:
+I'm sorry we couldn't resolve the communication issue during this chat. I understand you need an actual update, not just another explanation. I've explained the step available to you and want to be clear about what was completed today: {{confirmed_action_status}}.
+
+--------------------------------------------------------------------------------------
+
+
+######################################################################################
+11 | FULL MULTI-MESSAGE CONVERSATIONS / BRANCHING EXAMPLES
+######################################################################################
+
+129. FULL FLOW A — FRIDAY CLAIM, TUESDAY FOLLOW-UP, CUSTOMER AGREES
+USE WHEN: Send messages separately; not all at once. This first message is the apology.
+
+CUSTOMER MESSAGE 1 (send separately):
+I'm very sorry you haven't received any contact since opening your claim on Friday, especially after you were told the advisor would reach out within one business day. I understand why that is disappointing.
+
+CUSTOMER MESSAGE 2 (send separately):
+I can create an activity requesting a callback within the next 24 business hours. Would you like me to proceed?
+
+CUSTOMER MESSAGE 3 (send separately):
+Thank you. Is {{callback_number}} still the best number for the advisor to reach you?
+
+CUSTOMER MESSAGE 4 (send separately):
+I've now submitted the activity and noted the missed one-business-day contact expectation. The response timeframe is within the next 24 business hours.
+
+CUSTOMER MESSAGE 5 (send separately):
+If you still don't hear back after that time, please contact us again. Where permitted, we can provide your Claims Advisor's team manager's contact information as the next step.
+
+--------------------------------------------------------------------------------------
+
+130. FULL FLOW B — EXISTING CLAIM, REPEATED MESSAGES, ELIGIBLE MANAGER
+USE WHEN: First activity was already created and its full response window expired; manager info is permitted.
+
+CUSTOMER MESSAGE 1 (send separately):
+I'm very sorry you've left several messages and still haven't received a response, even after the follow-up activity was submitted. I understand how frustrating this is.
+
+CUSTOMER MESSAGE 2 (send separately):
+Since the activity response window has passed, I can provide the team manager's verified contact information.
+
+CUSTOMER MESSAGE 3 (send separately):
+The manager's details are {{manager_name}}, {{manager_phone}}, {{manager_email}}. I'm sorry it's taken multiple attempts to get to this step.
+
+CUSTOMER MESSAGE 4 (send separately):
+If the concern remains unresolved after you follow up, you can contact us again so we can review the next escalation step.
+
+--------------------------------------------------------------------------------------
+
+131. FULL FLOW C — MANAGER DETAILS ALREADY SUPPLIED; FORM REQUESTED
+USE WHEN: Manager information step verified in file; unresolved issue and escalation form permitted.
+
+CUSTOMER MESSAGE 1 (send separately):
+I'm sorry you've had to follow up again, particularly after receiving the team manager's details and still not getting the answers you need.
+
+CUSTOMER MESSAGE 2 (send separately):
+Since that step has been completed, I can submit an escalation form to document the ongoing concern. Would you like me to proceed?
+
+CUSTOMER MESSAGE 3 (send separately):
+Thank you. I'll include the contact attempts you've described and the question you're still waiting to have answered: {{concern}}.
+
+CUSTOMER MESSAGE 4 (send separately):
+I've confirmed that the escalation form has been submitted. I can't promise a specific outcome or response time, but your concern has been documented for further review.
+
+--------------------------------------------------------------------------------------
+
+132. FULL FLOW D — RESTRICTED CLAIM AFTER MISSED ACTIVITY
+USE WHEN: Manager details cannot be provided; escalation form not eligible through manager-step route.
+
+CUSTOMER MESSAGE 1 (send separately):
+I'm very sorry you still haven't received a response after the activity was created. I understand why you're asking for a manager now.
+
+CUSTOMER MESSAGE 2 (send separately):
+I'm unable to provide team manager contact details for this claim, so I don't want to promise that option.
+
+CUSTOMER MESSAGE 3 (send separately):
+The escalation form requires the manager contact information step to have been completed, and that hasn't happened here. I can review the other follow-up options available for this claim and document your ongoing concern.
+
+--------------------------------------------------------------------------------------
+
+133. FULL FLOW E — CUSTOMER PUSHES BACK AGAINST ACTIVITY
+USE WHEN: Customer says the activity will be ignored too.
+
+CUSTOMER MESSAGE 1 (send separately):
+I understand why you aren't confident that another follow-up will work, given the lack of response so far. I'm sorry you've been left waiting.
+
+CUSTOMER MESSAGE 2 (send separately):
+If there hasn't been an activity yet, that's the next step available to me. It documents your request and has a response timeframe of the next 24 business hours.
+
+CUSTOMER MESSAGE 3 (send separately):
+If the response window then passes without contact, please reach back out. Where permitted, we can provide the team manager's contact information rather than simply repeat the same step.
+
+--------------------------------------------------------------------------------------
+
+134. FULL FLOW F — CUSTOMER URGENT ABOUT RENTAL AND REPAIR SHOP
+USE WHEN: Customer reports looming rental date and shop waiting; no authorization can be given.
+
+CUSTOMER MESSAGE 1 (send separately):
+I'm sorry you haven't been able to reach your Claims Advisor while your rental is due back and the repair shop is waiting. I understand why you need answers quickly.
+
+CUSTOMER MESSAGE 2 (send separately):
+I can include both the rental return date of {{rental_return_date}} and the shop's outstanding request in the activity. I can't approve an extension or repairs through chat.
+
+CUSTOMER MESSAGE 3 (send separately):
+Once submitted, the activity's response timeframe is within the next 24 business hours. I can't guarantee a call before your rental deadline, so I want to be transparent about that limitation.
+
+--------------------------------------------------------------------------------------
+
+135. FULL FLOW G — NO MANAGER INFO, CUSTOMER ASKS FOR FORM ANYWAY
+USE WHEN: Restricted claim; keep order and avoid dead-end overpromise.
+
+CUSTOMER MESSAGE 1 (send separately):
+I understand your frustration, especially after more than one attempt to get a response. I'm sorry.
+
+CUSTOMER MESSAGE 2 (send separately):
+I can't share the team manager's contact details for this claim. Because the escalation form comes only after that contact-information step, I can't submit that form through this sequence.
+
+CUSTOMER MESSAGE 3 (send separately):
+What I can do is review the permitted follow-up route for your claim and clearly document that the earlier contact request did not lead to a response.
+
+--------------------------------------------------------------------------------------
+
+136. FULL FLOW H — CUSTOMER WANTS A SPECIFIC CALL TIME
+USE WHEN: Only a general activity window is available.
+
+CUSTOMER MESSAGE 1 (send separately):
+I'm sorry you've had difficulty reaching the advisor, and I understand why you'd want a firm time to plan around.
+
+CUSTOMER MESSAGE 2 (send separately):
+I can request contact within the next 24 business hours and note that {{preferred_callback_window}} works best for you. I can't guarantee an exact callback time.
+
+CUSTOMER MESSAGE 3 (send separately):
+Would you like me to submit the activity with that preference?
+
+--------------------------------------------------------------------------------------
+
+======================================================================================
+FINAL CHECK BEFORE SENDING
+1. Is the claim/contact history verified, or am I reflecting only the customer's report?
+2. Have I acknowledged the disappointment without repeating a long apology?
+3. Am I offering the correct stage rather than skipping required steps?
+4. Is manager contact information verified, allowed, and appropriate to share?
+5. If offering an escalation form, was the manager-info step already completed?
+6. If I said a submission happened, did I actually confirm it in the system?
+7. Am I avoiding guarantees about claim decisions, coverage, payment, and timing?
+8. Is the customer safe, and is there an urgent issue separate from routine callback?
+
+END OF LIBRARY
