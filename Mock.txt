@@ -1,0 +1,208 @@
+{
+  "mockupType": "auto_new",
+  "mockupConfig": {
+    "chatTitle": "TD Insurance — Auto Claim",
+    "chatSubtitle": "New Auto Claim | Proposed Digital Chat Intake",
+    "dividerPrefix": "Auto Claim Chat Transcript",
+    "labels": {
+      "cust": "Customer",
+      "policy": "Policy #",
+      "claim": "Claim #",
+      "date": "Date of Loss",
+      "vehicle": "Vehicle",
+      "incident": "Contact / Incident"
+    }
+  },
+  "customer": {
+    "custName": "Alex Morgan",
+    "agentName": "Agent",
+    "policyNo": "TDI-DEMO-1204",
+    "claimNo": "CLM-DEMO-1204",
+    "vehicleInfo": "2022 Honda Civic | Grey | AB DEMO123",
+    "lossDate": "December 4, 2026",
+    "custContact": "403-555-0147 | alex.morgan@example.com",
+    "incidentNote": "Calgary, AB — Insured rear-ended TP; 2 occupants each; no injuries; drivable; $500 Collision deductible; preferred repair/appraisal and rental."
+  },
+  "messages": [
+    {
+      "id": "m_auto_001",
+      "role": "agent",
+      "time": "1:00 PM",
+      "text": "Thank you for contacting TD Insurance. My name is Agent. May I have your name, please?"
+    },
+    {
+      "id": "m_auto_002",
+      "role": "customer",
+      "time": "1:00 PM",
+      "text": "Alex Morgan. I was in an accident this morning and need to open a claim."
+    },
+    {
+      "id": "m_auto_003",
+      "role": "agent",
+      "time": "1:01 PM",
+      "text": "I’m sorry to hear that, Alex. I’ll be happy to help you through this. Are you somewhere safe to continue, and did anyone involved have any injuries, including passengers in either vehicle or any pedestrians or cyclists?"
+    },
+    {
+      "id": "m_auto_004",
+      "role": "customer",
+      "time": "1:01 PM",
+      "text": "Yes, I’m home now. My wife and I were in my car, and there were two adults in the other car. All four of us are adults and nobody had injuries. No pedestrians or cyclists were involved."
+    },
+    {
+      "id": "m_auto_005",
+      "role": "agent",
+      "time": "1:02 PM",
+      "text": "I’m glad everyone is okay. You can also start your claim through the TD Insurance app if you prefer. We can certainly complete it here instead, although it may take a little while. Do you have time to continue with me?"
+    },
+    {
+      "id": "m_auto_006",
+      "role": "customer",
+      "time": "1:02 PM",
+      "text": "Yes, I’d rather do it here. I have time."
+    },
+    {
+      "id": "m_auto_007",
+      "role": "agent",
+      "time": "1:03 PM",
+      "text": "Absolutely. Before we get started, I’ll share our privacy and digital consent information.\n\n[Insert approved Privacy/PIPEDA consent script verbatim]\n\n[Insert approved Digital Consent script verbatim]\n\nDo you agree to each consent, and would you prefer claim updates by email or text?"
+    },
+    {
+      "id": "m_auto_008",
+      "role": "customer",
+      "time": "1:03 PM",
+      "text": "Yes to both. Email updates please."
+    },
+    {
+      "id": "m_auto_009",
+      "role": "agent",
+      "time": "1:04 PM",
+      "text": "Thank you. I have your mailing address as 100 Example Avenue, Calgary, AB T2P 0A1, your phone ending in 0147 and alex.morgan@example.com. Is everything still correct, and is that the best number for your Claims Advisor to reach you?"
+    },
+    {
+      "id": "m_auto_010",
+      "role": "customer",
+      "time": "1:04 PM",
+      "text": "Yes, all correct. That’s my only phone number and the best one to call."
+    },
+    {
+      "id": "m_auto_011",
+      "role": "agent",
+      "time": "1:05 PM",
+      "text": "Perfect, thank you. Could you tell me when the accident happened and describe what happened and where?"
+    },
+    {
+      "id": "m_auto_012",
+      "role": "customer",
+      "time": "1:06 PM",
+      "text": "Today, December 4, around 9:15 AM, on Macleod Trail at 25 Avenue SE in Calgary. I was driving my 2022 Honda Civic when traffic stopped at the light. I braked too late and hit the back of the SUV ahead of me. Both of us pulled over. Neither car was parked."
+    },
+    {
+      "id": "m_auto_013",
+      "role": "agent",
+      "time": "1:06 PM",
+      "text": "Thank you for explaining that. Can you confirm the colour and licence plate of your Civic, and let me know what damage you can see, whether it had any prior damage and whether it’s still drivable?"
+    },
+    {
+      "id": "m_auto_014",
+      "role": "customer",
+      "time": "1:07 PM",
+      "text": "It’s grey, Alberta plate DEMO123. The front bumper is cracked and the hood is dented. No prior damage. It’s drivable and I drove it home."
+    },
+    {
+      "id": "m_auto_015",
+      "role": "agent",
+      "time": "1:07 PM",
+      "text": "Thanks. Were you able to exchange information with the other driver? Please share whatever driver, vehicle and insurance details you have."
+    },
+    {
+      "id": "m_auto_016",
+      "role": "customer",
+      "time": "1:09 PM",
+      "text": "Yes. Jordan Lee, 403-555-0158, 200 Example Road, Calgary AB T2P 0A2. Alberta licence DEMO-DL-02. A white 2021 Toyota RAV4, Alberta plate DEMO456. Example Insurance, policy DEMO-TP-456. Their rear bumper was damaged but their SUV was drivable too. I have pictures of everything."
+    },
+    {
+      "id": "m_auto_017",
+      "role": "agent",
+      "time": "1:09 PM",
+      "text": "That’s very helpful. Were there any witnesses, or did police, fire or ambulance attend? Also, were there any drugs, medication affecting your driving, or alcohol involved on your part?"
+    },
+    {
+      "id": "m_auto_018",
+      "role": "customer",
+      "time": "1:10 PM",
+      "text": "No witnesses. Police attended and gave me report number DEMO-2026-1204. No charges were laid. No fire or ambulance, and no drugs, medication or alcohol."
+    },
+    {
+      "id": "m_auto_019",
+      "role": "agent",
+      "time": "1:10 PM",
+      "text": "Thank you. I have the information I need to get your claim started. I’ll take a moment to review your policy and the options available to you."
+    },
+    {
+      "id": "m_auto_020",
+      "role": "agent",
+      "time": "1:12 PM",
+      "text": "Based on what you’ve shared, it appears you may be at fault for the collision. Your vehicle damage appears to fall under Collision coverage, with a $500 deductible that would apply. Your Claims Advisor will review the circumstances and confirm fault, coverage and the deductible. As police already attended, I’ll include your report number on the claim."
+    },
+    {
+      "id": "m_auto_021",
+      "role": "customer",
+      "time": "1:12 PM",
+      "text": "Okay, I understand. I need to get my car fixed and I’ll need a rental while it’s in the shop."
+    },
+    {
+      "id": "m_auto_022",
+      "role": "agent",
+      "time": "1:13 PM",
+      "text": "Your policy appears to include the Grand Touring Solution with a $5,000 rental limit, subject to confirmation by your Claims Advisor. I can help arrange a rental for when your vehicle goes in for repairs. You’re free to choose your repair, appraisal and rental providers. Do you have a shop in mind?"
+    },
+    {
+      "id": "m_auto_023",
+      "role": "customer",
+      "time": "1:13 PM",
+      "text": "No, I don’t. Somewhere close to home would be good. A compact rental is fine."
+    },
+    {
+      "id": "m_auto_024",
+      "role": "agent",
+      "time": "1:14 PM",
+      "text": "I can recommend our preferred repair facility, [DRP name – demo], at [DRP address – demo], near your home. Repairs through our preferred network come with a workmanship guarantee for as long as you own the vehicle and remain insured with TD, and the shop can coordinate repairs and rental timing. Would you like to use this shop for an in-person appraisal, or would you prefer a photo-based appraisal if eligible?"
+    },
+    {
+      "id": "m_auto_025",
+      "role": "customer",
+      "time": "1:14 PM",
+      "text": "The preferred shop sounds good. I’d prefer to have them look at it in person. I’m fine with your preferred rental provider too."
+    },
+    {
+      "id": "m_auto_026",
+      "role": "agent",
+      "time": "1:15 PM",
+      "text": "Sounds good. I’ll set up the in-person appraisal referral and rental reservation for your repair dates. While I finish the claim, I wanted to let you know a short survey may appear when our chat ends. Your feedback is always appreciated."
+    },
+    {
+      "id": "m_auto_027",
+      "role": "agent",
+      "time": "1:17 PM",
+      "text": "Your claim is now open. Your claim number is CLM-DEMO-1204. Your Claims Advisor, Taylor Brooks, will contact you within the next business day to review the claim. I’ve sent the appraisal referral to your chosen preferred shop and arranged a compact rental reservation to begin when repairs start. The shop will coordinate the appointment with you. I’ll also send your claim details to your confirmed email address."
+    },
+    {
+      "id": "m_auto_028",
+      "role": "agent",
+      "time": "1:17 PM",
+      "text": "Just to recap, the apparent Collision deductible is $500, and your Claims Advisor will confirm fault and coverage. Is there anything else I can help you with today?"
+    },
+    {
+      "id": "m_auto_029",
+      "role": "customer",
+      "time": "1:18 PM",
+      "text": "No, that’s everything. Thank you for making it easy."
+    },
+    {
+      "id": "m_auto_030",
+      "role": "agent",
+      "time": "1:18 PM",
+      "text": "You’re very welcome, Alex. I’m glad I could help, and I hope the rest of your claim goes smoothly. Thank you for choosing TD Insurance."
+    }
+  ]
+}
