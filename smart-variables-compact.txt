@@ -1,0 +1,688 @@
+ <!-- ===== SMART VARIABLES PANEL UPGRADE V2 ===== -->
+
+<style>
+    /* Compact single-row layout for smaller laptop displays. */
+    #leftDrawer { width: min(350px, 96vw); }
+    #leftDrawer .drawer-header { padding: 6px 9px; }
+    #leftDrawer .drawer-content { padding: 6px; gap: 6px; }
+    #leftDrawer .drawer-section { padding: 6px; }
+    #leftDrawer .drawer-section h3 { margin-bottom: 4px; }
+    #leftDrawer .drawer-section > p { font-size: 10px !important; line-height: 1.3; margin-bottom: 5px !important; }
+
+    #smartVarToolbar {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        margin-bottom: 5px;
+    }
+    #smartVarSearch, #smartVarMode {
+        width: 100%;
+        min-width: 0;
+        height: 26px;
+        padding: 3px 6px;
+        background: var(--bg-input);
+        color: var(--text-main);
+        border: 1px solid var(--border-light);
+        border-radius: 4px;
+        font-family: inherit;
+        font-size: 11px;
+        outline: none;
+    }
+    #smartVarSearch:focus, #smartVarMode:focus { border-color: var(--td-green); }
+    #smartVarStatus { font-size: 10px; color: var(--text-muted); line-height: 1.35; overflow-wrap: anywhere; }
+    #drawerVariablesList { gap: 3px !important; }
+    .smart-var-group {
+        border: 1px solid var(--border-light);
+        background: var(--bg-surface);
+        border-radius: 4px;
+        margin-bottom: 1px;
+        overflow: hidden;
+    }
+    .smart-var-group summary {
+        padding: 4px 6px;
+        font-size: 11px;
+        font-weight: 600;
+        line-height: 1.3;
+        color: var(--text-main);
+        background: var(--td-green-subtle);
+        cursor: pointer;
+    }
+    .smart-var-group summary:hover { background: var(--bg-card); }
+    #drawerVariablesList .var-edit-row {
+        display: grid;
+        grid-template-columns: minmax(0, 43%) minmax(0, 1fr);
+        align-items: center;
+        gap: 5px;
+        padding: 3px 5px;
+        border-bottom: 1px solid var(--border);
+    }
+    #drawerVariablesList .var-edit-row:last-child { border-bottom: 0; }
+    #drawerVariablesList .var-key-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2px;
+        width: 100%;
+        min-width: 0;
+    }
+    #drawerVariablesList .var-key-label {
+        font-family: inherit;
+        font-size: 11px;
+        line-height: 1.25;
+        font-weight: 600;
+        color: var(--text-main);
+        max-width: none;
+        min-width: 0;
+        white-space: normal;
+        overflow: visible;
+        overflow-wrap: anywhere;
+    }
+    #drawerVariablesList .var-rename-btn {
+        flex: 0 0 18px;
+        width: 18px;
+        height: 21px;
+        justify-content: center;
+        font-size: 12px;
+        padding: 0;
+    }
+    #drawerVariablesList .claim-field-input {
+        width: 100%;
+        min-width: 0;
+        height: 24px;
+        padding: 3px 5px;
+        font-size: 11px;
+        background: var(--bg-input);
+        border: 1px solid var(--border-light);
+        border-radius: 4px;
+    }
+    #drawerVariablesList .smart-empty { border-color: #b7791f; }
+    #drawerVariablesList .smart-filled { border-color: #10b981; }
+    #drawerVariablesList .claim-field-input:focus {
+        border-color: var(--td-green);
+        box-shadow: 0 0 0 2px var(--accent-glow);
+    }
+    .smart-var-empty-message { padding: 8px 4px; text-align: center; font-size: 11px; color: var(--text-muted); }
+    @media (max-width: 360px) {
+        #drawerVariablesList .var-edit-row { grid-template-columns: minmax(0, 46%) minmax(0, 1fr); }
+    }
+</style>
+
+<script>
+(function () {
+
+    const list = document.getElementById(
+        'drawerVariablesList'
+    );
+
+    if (!list) return;
+    if (window.__smartVariablesV2) return;
+    // Downloaded HTML contains a snapshot of the toolbar, but not its events.
+    const previousToolbar = document.getElementById('smartVarToolbar');
+    const previousMode = previousToolbar?.querySelector('#smartVarMode')?.value;
+    previousToolbar?.remove();
+    window.__smartVariablesV2 = true;
+
+    // Create search and filter controls
+
+    const toolbar = document.createElement('div');
+    toolbar.id = 'smartVarToolbar';
+
+    toolbar.innerHTML = `
+        <input
+            type="search"
+            id="smartVarSearch"
+            placeholder="Search variables..."
+            autocomplete="off"
+            aria-label="Search variables"
+        >
+
+        <select id="smartVarMode"
+                aria-label="Variable filter">
+            <option value="applicable">
+                Applicable Variables
+            </option>
+
+            <option value="all">
+                All Variables
+            </option>
+
+            <option value="missing">
+                Missing Applicable Variables
+            </option>
+        </select>
+
+        <div id="smartVarStatus"></div>
+    `;
+
+    list.before(toolbar);
+
+    const search = document.getElementById(
+        'smartVarSearch'
+    );
+
+    const mode = document.getElementById(
+        'smartVarMode'
+    );
+
+    const status = document.getElementById(
+        'smartVarStatus'
+    );
+
+    if (['all', 'applicable', 'missing'].includes(previousMode)) mode.value = previousMode;
+
+    let lastSignature = '';
+    let refreshPending = false;
+
+    const collapsedGroups = new Set();
+
+    // Convert technical keys into readable names
+
+    function readableName(key) {
+
+        const names = {
+            customer_name: 'Customer Name',
+            agent_name: 'Agent Name',
+            claim_number: 'Claim Number',
+            policy_number: 'Policy Number',
+            vehicle_year_make_model: 'Vehicle Details',
+            deductible_amount: 'Deductible Amount',
+            rental_reservation_number: 'Rental Reservation #',
+            next_followup_date: 'Next Follow-up Date',
+            drp: 'Preferred Repair Shop',
+            drp_adr: 'DRP Address',
+            drp_ph: 'DRP Phone Number',
+            'non-drp': 'Non-Preferred Repair Shop',
+            cx_email: 'Customer Email',
+            cx_address: 'Customer Address',
+            cx_phone: 'Customer Phone'
+        };
+
+        if (Object.prototype.hasOwnProperty.call(names, key)) {
+            return names[key];
+        }
+
+        return key
+            .replace(/[_-]+/g, ' ')
+            .replace(/\b\w/g, c => c.toUpperCase())
+            .replace(/\b(drp|ppn|id|ab|tp|cx|adr)\b/gi,
+                word => word.toUpperCase());
+    }
+
+    // Automatically categorize variables
+
+    function variableCategory(key) {
+
+        const k = key.toLowerCase();
+
+        if (/manager|escalat|follow.?up|deadline/.test(k))
+            return 'Escalation & Follow-up';
+
+        if (/advisor|adjuster/.test(k))
+            return 'Claims Advisor';
+
+        if (/non.?drp|drp|ppn|repair|body.?shop/.test(k))
+            return 'Repair Shops';
+
+        if (/rental|enterprise|reservation/.test(k))
+            return 'Rental';
+
+        if (/tow|storage/.test(k))
+            return 'Towing';
+
+        if (/^ab_|benefit|injur/.test(k))
+            return 'Accident Benefits';
+
+        if (/vehicle|incident|accident|driver|plate|^tp_/.test(k))
+            return 'Vehicle & Incident';
+
+        if (/claim|policy|deductible|coverage|fault/.test(k))
+            return 'Claim Information';
+
+        if (/property|contractor|residential/.test(k))
+            return 'Residential';
+
+        if (/customer|agent|^cx_|chat.?id/.test(k))
+            return 'General Information';
+
+        return 'Other Variables';
+    }
+
+    // Find variables in every response option
+
+    function collectAllVariables() {
+
+        const sheet = getActiveSheet();
+        const keys = new Set(getAllSheetVariables());
+
+        const sequences = getSheetSequences(sheet);
+
+        Object.entries(sequences || {})
+            .forEach(([box, options]) => {
+
+                if (!Array.isArray(options)) return;
+
+                options.forEach((option, index) => {
+
+                    const text =
+                        sheet.edits?.[`${box}:${index}`]
+                        ?? option.text
+                        ?? '';
+
+                    extractVariables(text)
+                        .forEach(key => keys.add(key));
+                });
+            });
+
+        return [...keys];
+    }
+
+    // Create an individual variable field
+
+    function createVariableRow(key, values) {
+
+        const row = document.createElement('div');
+        row.className = 'var-edit-row';
+
+        const heading = document.createElement('div');
+        heading.className = 'var-key-container';
+
+        const label = document.createElement('label');
+        label.className = 'var-key-label';
+        label.textContent = readableName(key);
+        label.title = `{{${key}}}`;
+
+        const rename = document.createElement('button');
+        rename.className = 'var-rename-btn';
+        rename.type = 'button';
+        rename.textContent = '\u270E';
+        rename.title = 'Rename variable';
+        rename.onclick = () => renameVariable(key);
+
+        const input = document.createElement('input');
+        input.type = 'text';
+        input.className = 'claim-field-input';
+        input.dataset.var = key;
+        input.value = values[key] || '';
+        input.placeholder = 'Enter ' + readableName(key);
+        input.autocomplete = 'off';
+
+        label.onclick = () => input.focus();
+
+        input.addEventListener('input', () => {
+            liveSet(key, input.value);
+            updateFieldStatus();
+        });
+
+        heading.append(label, rename);
+        row.append(heading, input);
+
+        return row;
+    }
+
+    // Show completed and missing fields
+
+    function updateFieldStatus() {
+
+        const values = getActiveSheet()?.variables || {};
+
+        list.querySelectorAll('[data-var]')
+            .forEach(input => {
+
+                const filled = Boolean(
+                    String(values[input.dataset.var] || '')
+                        .trim()
+                );
+
+                input.classList.toggle(
+                    'smart-filled', filled
+                );
+
+                input.classList.toggle(
+                    'smart-empty', !filled
+                );
+            });
+    }
+
+    // Main smart variable renderer
+
+    function refreshSmartVariables(force = false) {
+
+        const sheet = getActiveSheet();
+
+        if (!sheet) return;
+
+        const values = sheet.variables || {};
+
+        const editor = editors[activeBoxIdx];
+
+        const applicable = editor
+            ? extractVariables(upSource(editor))
+            : [];
+
+        const missing = applicable.filter(
+            key => !String(values[key] || '').trim()
+        );
+
+        const query = search.value.trim().toLowerCase();
+        const normalizedQuery = query.replace(/[{}]/g, '').replace(/[_-]+/g, ' ').trim();
+
+        const selectedMode = mode.value;
+
+        let keys;
+
+        if (query || selectedMode === 'all') {
+
+            keys = collectAllVariables();
+
+        } else if (selectedMode === 'missing') {
+
+            keys = missing;
+
+        } else {
+
+            keys = applicable;
+        }
+
+        if (query) {
+
+            keys = keys.filter(key =>
+                key.toLowerCase().includes(query) ||
+                key.toLowerCase().replace(/[_-]+/g, ' ').includes(normalizedQuery) ||
+                readableName(key).toLowerCase().includes(normalizedQuery) ||
+                variableCategory(key).toLowerCase().includes(normalizedQuery)
+            );
+        }
+
+        keys = [...new Set(keys)].sort((a, b) =>
+            readableName(a).localeCompare(readableName(b))
+        );
+
+        const boxName = document.getElementById(
+            `title${activeBoxIdx}`
+        )?.textContent || `Box ${activeBoxIdx + 1}`;
+
+        status.textContent =
+            `${boxName} | ${applicable.length - missing.length}` +
+            `/${applicable.length} completed | ` +
+            `${missing.length} missing` +
+            (query ? ` | ${keys.length} search results` : '');
+
+        const signature = JSON.stringify([
+            sheet.id,
+            activeBoxIdx,
+            selectedMode,
+            query,
+            keys
+        ]);
+
+        // Avoid rebuilding the inputs while typing.
+
+        const correctStructure = list.children.length > 0 &&
+            [...list.children].every(el => el.matches('.smart-var-group, .smart-var-empty-message'));
+        if (!force && correctStructure && signature === lastSignature) {
+            updateFieldStatus();
+            return;
+        }
+
+        // Keep focus while completing a missing field.
+
+        if (!force &&
+            correctStructure && selectedMode === 'missing' &&
+            !query &&
+            document.activeElement?.matches('#drawerVariablesList input')) {
+            updateFieldStatus();
+            return;
+        }
+
+        lastSignature = signature;
+        list.replaceChildren();
+
+        if (!keys.length) {
+
+            const message = document.createElement('div');
+            message.className = 'smart-var-empty-message';
+
+            message.textContent = query
+                ? 'No matching variables found.'
+                : selectedMode === 'missing'
+                    ? 'No missing applicable variables.'
+                    : 'No variables required in this box.';
+
+            list.appendChild(message);
+            return;
+        }
+
+        const groups = new Map();
+
+        keys.forEach(key => {
+
+            const category = variableCategory(key);
+
+            if (!groups.has(category)) {
+                groups.set(category, []);
+            }
+
+            groups.get(category).push(key);
+        });
+
+        groups.forEach((groupKeys, category) => {
+
+            const group = document.createElement('details');
+            group.className = 'smart-var-group';
+
+            group.open =
+                Boolean(query) ||
+                !collapsedGroups.has(category);
+
+            const heading = document.createElement('summary');
+
+            heading.textContent =
+                `${category} (${groupKeys.length})`;
+
+            heading.addEventListener('click', () => {
+
+                if (query) return;
+
+                if (group.open) {
+                    collapsedGroups.add(category);
+                } else {
+                    collapsedGroups.delete(category);
+                }
+            });
+
+            group.appendChild(heading);
+
+            groupKeys.forEach(key => {
+
+                group.appendChild(
+                    createVariableRow(key, values)
+                );
+            });
+
+            list.appendChild(group);
+        });
+
+        updateFieldStatus();
+    }
+
+    // Automatically refresh without interrupting typing
+
+    function scheduleSmartRefresh() {
+
+        if (!document.getElementById('leftDrawer')
+            ?.classList.contains('open')) return;
+
+        if (refreshPending) return;
+
+        refreshPending = true;
+
+        queueMicrotask(() => {
+
+            refreshPending = false;
+            refreshSmartVariables();
+
+        });
+    }
+
+    // Connect to the existing variable system
+
+    renderDrawerVariables = function () {
+        refreshSmartVariables(true);
+    };
+
+    const originalSetActiveBox = setActiveBoxIndex;
+
+    setActiveBoxIndex = function (...args) {
+
+        const result = originalSetActiveBox.apply(
+            this, args
+        );
+
+        scheduleSmartRefresh();
+
+        return result;
+    };
+
+    const originalCheckVariables = checkForVariables;
+
+    checkForVariables = function (...args) {
+
+        const result = originalCheckVariables.apply(
+            this, args
+        );
+
+        scheduleSmartRefresh();
+
+        return result;
+    };
+
+
+    // Keep all copies of a variable in sync, not only the preset responses.
+    // These three keys are also wired into the original claim-context ribbon.
+    const fixedKeys = new Set(['customer_name', 'claim_number', 'policy_number']);
+    const owns = (obj, key) => Object.prototype.hasOwnProperty.call(obj || {}, key);
+    const replaceKey = (text, oldKey, newKey) => typeof text === 'string'
+        ? text.replace(/\{\{([a-zA-Z0-9_\- ]+)\}\}/g,
+            (token, key) => key.trim() === oldKey ? `{{${newKey}}}` : token)
+        : text;
+
+    function safeRename(oldKey) {
+        const answer = prompt(`Rename variable key "{{${oldKey}}}" to:`, oldKey);
+        if (answer === null) return;
+        const newKey = answer.trim().replace(/[^a-zA-Z0-9_\-]/g, '_');
+        if (!newKey || oldKey === newKey) return;
+        if (fixedKeys.has(oldKey) || fixedKeys.has(newKey)) {
+            toast('Customer Name, Claim Number and Policy Number are linked to the claim toolbar and cannot be renamed here.');
+            return;
+        }
+        if (['__proto__', 'constructor', 'prototype'].includes(newKey)) {
+            toast('Please choose a different variable name.');
+            return;
+        }
+        const sheets = state.sheets;
+        const active = getActiveSheet();
+        if (!active) return;
+        // Never silently overwrite an existing value in another workspace.
+        if (sheets.some(s => owns(s.variables, oldKey) && owns(s.variables, newKey) &&
+            String(s.variables[oldKey] ?? '').trim() && String(s.variables[newKey] ?? '').trim() &&
+            s.variables[oldKey] !== s.variables[newKey])) {
+            toast('Rename cancelled: both variables have different saved values in a workspace.');
+            return;
+        }
+        const occurs = text => extractVariables(typeof text === 'string' ? text : '').includes(newKey);
+        const targetExists = DEFAULT_VARS.includes(newKey) || sheets.some(s =>
+            owns(s.variables, newKey) || (s.contents || []).some(occurs) ||
+            Object.values(s.edits || {}).some(occurs) ||
+            Object.values(getSheetSequences(s) || {}).some(opts => Array.isArray(opts) && opts.some(o => occurs(o.text)))
+        ) || editors.some(ed => occurs(upSource(ed)));
+        if (targetExists && !confirm(`{{${newKey}}} already exists. Merge {{${oldKey}}} into it across all workspaces?`)) return;
+
+        // Capture current responses before altering any stored templates.
+        const activeSources = editors.map(ed => upSource(ed));
+        active.contents = activeSources.slice();
+        const seen = new Set();
+        function renameOptions(seqs) {
+            if (!seqs || seen.has(seqs)) return;
+            seen.add(seqs);
+            Object.values(seqs).forEach(opts => {
+                if (Array.isArray(opts)) opts.forEach(o => {
+                    if (o && typeof o.text === 'string') o.text = replaceKey(o.text, oldKey, newKey);
+                });
+            });
+        }
+        sheets.forEach(s => {
+            renameOptions(getSheetSequences(s));
+            if (Array.isArray(s.contents)) s.contents = s.contents.map(t => replaceKey(t, oldKey, newKey));
+            Object.keys(s.edits || {}).forEach(k => {
+                s.edits[k] = replaceKey(s.edits[k], oldKey, newKey);
+            });
+            if (owns(s.variables, oldKey)) {
+                if (!String(s.variables[newKey] ?? '').trim()) s.variables[newKey] = s.variables[oldKey];
+                delete s.variables[oldKey];
+            }
+        });
+        renameOptions(boxSequences);
+        DEFAULT_VARS = [...new Set(DEFAULT_VARS.map(k => k === oldKey ? newKey : k))];
+        editors.forEach((ed, i) => {
+            ed.innerHTML = replaceKey(activeSources[i], oldKey, newKey);
+            upFill(ed, active.variables || {});
+            // Avoid bringing back the old key through the box's undo history.
+            if (typeof boxHistories !== 'undefined') {
+                boxHistories[i] = (boxHistories[i] || []).map(html => {
+                    const temp = document.createElement('div');
+                    temp.innerHTML = html;
+                    temp.querySelectorAll('[data-live-var]').forEach(el => {
+                        if (el.dataset.liveVar === oldKey) el.dataset.liveVar = newKey;
+                    });
+                    return replaceKey(temp.innerHTML, oldKey, newKey);
+                });
+                if (!boxHistories[i].length) boxHistories[i].push(ed.innerHTML);
+            }
+            commitCurrentOption(i);
+            checkForVariables(i);
+            updatePaneStats(i);
+        });
+        saveBrowserData();
+        if (document.getElementById('varModal')?.classList.contains('active')) openVarModal();
+        if (search.value.trim()) {
+            const q = search.value.toLowerCase().replace(/[{}]/g, '').replace(/[_-]+/g, ' ').trim();
+            if (q && (oldKey.toLowerCase().replace(/[_-]+/g, ' ').includes(q) || readableName(oldKey).toLowerCase().includes(q))) {
+                search.value = newKey;
+            }
+        }
+        refreshSmartVariables(true);
+        refreshLiveToolbar();
+        if (typeof searchBarPanel !== 'undefined' && !searchBarPanel.classList.contains('hidden')) runSearch();
+        toast(`Renamed {{${oldKey}}} to {{${newKey}}}`);
+    }
+    renameVariable = safeRename;
+
+    // Restore the enhanced renderer if another original routine writes plain rows.
+    const observer = new MutationObserver(() => {
+        if (!list.children.length || [...list.children].some(el =>
+            !el.matches('.smart-var-group, .smart-var-empty-message'))) {
+            refreshSmartVariables(true);
+        }
+    });
+    observer.observe(list, { childList: true });
+
+    // Search and filter events
+
+    search.addEventListener('input', () => {
+        refreshSmartVariables(true);
+    });
+
+    mode.addEventListener('change', () => {
+        refreshSmartVariables(true);
+    });
+
+    list.addEventListener('focusout', () => {
+        setTimeout(() => scheduleSmartRefresh(), 150);
+    });
+
+    refreshSmartVariables(true);
+
+})();
+</script>
+
+<!-- ===== END SMART VARIABLES PANEL UPGRADE V2 ===== -->
